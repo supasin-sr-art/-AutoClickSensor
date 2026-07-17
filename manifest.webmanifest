@@ -1,0 +1,11 @@
+{
+  "name": "AUTO.CLICK SENSOR Download",
+  "short_name": "AUTO.CLICK",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#171310",
+  "theme_color": "#211915",
+  "icons": [
+    {"src":"assets/app-icon.png","sizes":"512x512","type":"image/png"}
+  ]
+}
